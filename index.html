@@ -19,6 +19,31 @@
 </head>
 
 <body>
+    <div id="w3menu" style="background:#282A35;overflow-x:auto;white-space:nowrap;position:sticky;top:0;z-index:9999;font-family:Arial"></div>
+    <div id="w3pages" style="font-family:Arial;background:#282A35;color:#fff;text-align:center;padding:30px 15px">
+        <h1 style="font-size:42px">Learn to Code</h1>
+        <p>Free tutorials, examples and references.</p>
+        <p style="color:#FFF4A3;font-weight:bold">No sign-up needed, just start learning.</p>
+        
+        </div>
+
+    <script>
+var topics=["HTML","CSS","JAVASCRIPT","SQL","PYTHON","JAVA","C","C++","C#","PHP","AI","AWS","W3.CSS","MYSQL","EXCEL","HOW TO","REACT","NUMPY","PANDAS","RUST","BASH","R","DSA","TYPESCRIPT","NODEJS","DJANGO","TOOLS","GIT","POSTGRESQL","POWER BI","BOOTSTRAP","XML","DART","PLAYWRIGHT","JQUERY","CYBERSECURITY","KOTLIN","INTRO TO HTML & CSS","MATH","GO","ANGULAR","MONGODB","INTRO TO PROGRAMMING","SQLITE","DATA SCIENCE","GEN AI","SWIFT","ASP","ANGULARJS","SHEETS","VUE","SCIPY","SASS","SPRING BOOT","PYTORCH"];
+var menu=document.getElementById("w3menu"),pages=document.getElementById("w3pages");
+topics.forEach(function(t,i){
+var id=t.toLowerCase().replace(/[^a-z0-9]/g,"");
+var a=document.createElement("a");a.href="#"+id;a.textContent=t;
+a.style.cssText="display:inline-block;color:#fff;padding:14px 16px;text-decoration:none;font-size:15px;letter-spacing:1px";
+a.onclick=function(){document.querySelectorAll("#w3menu a").forEach(x=>x.style.background="");a.style.background="#000"};
+menu.appendChild(a);
+var d=document.createElement("div");d.id=id;
+d.style.cssText="padding:35px 15px;border-top:1px solid #444";
+d.innerHTML="<h2>"+t+" - Learning</h2><p>"+t+" shikhtechi. Example shoho practice korbo.</p>";
+pages.appendChild(d);
+});
+</script>
+        
+        
 
     <!-- ================= HEADER ================= -->
 
